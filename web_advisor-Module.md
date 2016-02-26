@@ -3,12 +3,12 @@ This module accesses the WebAdvisor service, currently it only exposes the class
 ##Module Structure
 ```bash
 web_advisor
-├── __init__.py
+├── __init__.py # Loads the Javascript files in the scripts folder into memory on module load
 ├── constants.py
-├── module.py
-├── navigator.py
+├── module.py # Main file of the module, contains route logic
+├── navigator.py # Selenium driver logic
 └── scripts
-    └── class_schedule_extractor.js
+    └── class_schedule_extractor.js # Schedule page parser to get the student's class schedule
 ```
 
 ##Module Routes
