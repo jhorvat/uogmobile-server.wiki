@@ -1,7 +1,7 @@
 This module accesses the WebAdvisor service, currently it only exposes the class schedule of the student
 
 ##Module Structure
-```
+```bash
 web_advisor
 ├── __init__.py
 ├── constants.py
