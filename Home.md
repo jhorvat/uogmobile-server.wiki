@@ -3,7 +3,7 @@ Welcome to the uogmobile-server wiki!
 This repo is the server component of the UoG Mobile application. It's mainly built using Flask however there's a few other components that do the bulk of the heavy lifting behind the scenes. The Flask server utilizes a [Selenium Grid](http://www.seleniumhq.org/docs/07_selenium_grid.jsp) to delegate scraping tasks on the server-side to Selenium browser nodes. These nodes can scale to an arbitrary number of instances depending on expected load, with the scaling potentially being automated in the future. This ensures that the client load on the API can be dealt with, however this is currently theoretical and no load testing has occurred to definitively prove it.
 
 ##Project Structure
-```
+```bash
 server
 ├── Dockerfile
 ├── docker-compose.yml
