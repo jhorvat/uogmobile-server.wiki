@@ -24,9 +24,6 @@ from ..api_error import ApiError
 
 class Navigator(webdriver.Remote):
     def __init__(self, cookies):
-        """
-        Super init and then navigate to the login page since we always want there to be a page immediately
-        """
         super(Navigator, self).__init__(
             command_executor='http://hub:4444/wd/hub',
             desired_capabilities=DesiredCapabilities.CHROME
